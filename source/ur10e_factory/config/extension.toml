@@ -1,0 +1,18 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+title = "UR10e Factory Tasks"
+author = "Tshiamo"
+description = "Factory manipulation tasks (peg insertion, gear mesh, nut threading) using UR10e robot with Robotiq 2F-140 gripper"
+repository = ""
+keywords = ["isaaclab", "ur10e", "robotiq", "manipulation", "factory", "peg-insertion"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_assets" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "ur10e_factory"
+
+[isaac_lab_settings]

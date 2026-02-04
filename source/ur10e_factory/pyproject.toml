@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools", "wheel", "toml"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ur10e_factory"
+version = "0.1.0"
+description = "UR10e Factory manipulation tasks for IsaacLab"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ur10e_factory*"]
